@@ -1,0 +1,13 @@
+Command : git branch -a
+
+Terminal Output : 
+
+* bug-fix-revert
+  bug-fix-typo
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/bug-fix-revert
+  remotes/origin/bug-fix-typo
+  remotes/origin/main
+  remotes/origin/patch-1
+  remotes/origin/patch-2
